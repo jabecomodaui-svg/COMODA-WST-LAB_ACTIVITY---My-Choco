@@ -1,0 +1,107 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color:  #F8F1E7;
+    color: #543A2A;
+}
+
+.navigation-bar{
+    background-color: #543A2A;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    font-size: 28px;
+}
+
+.navigation-bar ul{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navigation-bar a{
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.navigation-bar a:hover{
+    color: #E8C9A9;
+}
+
+.choco{
+    min-height: 500px;
+    padding: 60px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    background-color: #F1DFCC;
+}
+
+.choco-image{
+    width: 400px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 25px;
+}
+
+.choco-text{
+    max-width: 500px;
+}
+
+.choco-text h1{
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.choco-text h3{
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.choco-text p{
+    font-size: 17px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.button{
+    display:inline-block;
+    background-color: #795239;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background-color: #A87951;
+}
+
+.section{
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.section h2{
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.subtitle{
+      margin-bottom: 30px;
+}

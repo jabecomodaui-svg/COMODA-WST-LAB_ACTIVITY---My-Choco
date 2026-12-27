@@ -1,0 +1,68 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color:  #F8F1E7;
+    color: #543A2A;
+}
+
+.navigation-bar{
+    background-color: #543A2A;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    font-size: 28px;
+}
+
+.navigation-bar ul{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navigation-bar a{
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.navigation-bar a:hover{
+    color: #E8C9A9;
+}
+
+
+
+.facts-container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 800px;
+    margin: auto;
+}
+
+.fact-card{
+    background-color: #FFF9F1;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px rgba(84, 58, 42, 0.10);
+    font-size: 17px;
+}
+
+.fact-card span {
+    font-size: 30px;
+}
+
+.fact-card p {
+    margin-top: 12px;
+}
